@@ -52,3 +52,4 @@ local.properties
 *.tmp
 *.bak
 *.zip
+assets/service-account.json
