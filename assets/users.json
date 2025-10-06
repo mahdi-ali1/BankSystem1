@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Hussein",
+    "balance": 3200.75,
+    "lastUpdate": "2025-08-10",
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 1500,
+        "date": "2025-07-20",
+        "location": "Main Branch - New York",
+        "note": "Salary deposit"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 200,
+        "date": "2025-07-25",
+        "location": "ATM #1234",
+        "note": "Groceries"
+      },
+      {
+        "type": "Deposit",
+        "amount": 500,
+        "date": "2025-08-05",
+        "location": "Online Transfer",
+        "note": "Freelance project"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 100,
+        "date": "2025-08-07",
+        "location": "Store #567",
+        "note": "Electronics purchase"
+      },
+      {
+        "type": "Deposit",
+        "amount": 600,
+        "date": "2025-08-09",
+        "location": "Main Branch - New York",
+        "note": "Bonus"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 100,
+        "date": "2025-08-10",
+        "location": "ATM #1234",
+        "note": "Gas station"
+      }
+    ]
+  },
+  {
+    "name": "Mahdi",
+    "balance": 5800.00,
+    "lastUpdate": "2025-08-10",
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 3000,
+        "date": "2025-07-21",
+        "location": "Main Branch - Chicago",
+        "note": "Salary deposit"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 700,
+        "date": "2025-07-27",
+        "location": "ATM #2345",
+        "note": "Rent payment"
+      },
+      {
+        "type": "Deposit",
+        "amount": 2000,
+        "date": "2025-07-30",
+        "location": "Online Transfer",
+        "note": "Project payment"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 500,
+        "date": "2025-08-03",
+        "location": "Store #890",
+        "note": "Furniture purchase"
+      },
+      {
+        "type": "Deposit",
+        "amount": 1000,
+        "date": "2025-08-08",
+        "location": "Main Branch - Chicago",
+        "note": "Bonus"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 0,
+        "date": "2025-08-09",
+        "location": "Online Refund",
+        "note": "Returned item"
+      }
+    ]
+  },
+  {
+    "name": "Ali",
+    "balance": 2500.50,
+    "lastUpdate": "2025-08-10",
+    "transactions": [
+      {
+        "type": "Deposit",
+        "amount": 1200.50,
+        "date": "2025-07-15",
+        "location": "Main Branch - Los Angeles",
+        "note": "Salary deposit"
+      },
+      {
+        "type": "Deposit",
+        "amount": 1000,
+        "date": "2025-07-25",
+        "location": "Online Transfer",
+        "note": "Freelance payment"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 200,
+        "date": "2025-07-28",
+        "location": "ATM #3456",
+        "note": "Groceries"
+      },
+      {
+        "type": "Deposit",
+        "amount": 300,
+        "date": "2025-08-01",
+        "location": "Main Branch - Los Angeles",
+        "note": "Bonus"
+      },
+      {
+        "type": "Withdraw",
+        "amount": 300,
+        "date": "2025-08-05",
+        "location": "Store #123",
+        "note": "Clothing"
+      },
+      {
+        "type": "Deposit",
+        "amount": 200,
+        "date": "2025-08-07",
+        "location": "Online Transfer",
+        "note": "Gift"
+      }
+    ]
+  }
+]

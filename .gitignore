@@ -1,0 +1,54 @@
+###################################
+# Visual Studio / ASP.NET Core
+###################################
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.log
+
+# IIS / Hosting
+*.vspscc
+*.vssscc
+*.pubxml
+*.publishsettings
+
+###################################
+# Flutter / Dart
+###################################
+build/
+.dart_tool/
+.packages
+.pub-cache/
+pubspec.lock
+
+# Android
+*.iml
+.gradle/
+local.properties
+**/android/**/GeneratedPluginRegistrant.java
+
+# iOS / macOS
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Pods/
+**/macos/Flutter/Flutter-Debug.xcconfig
+**/macos/Flutter/Flutter-Release.xcconfig
+
+# Linux / Windows
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+###################################
+# General
+###################################
+*.DS_Store
+*.vsidx
+*.swp
+*.lock
+*.tmp
+*.bak
+*.zip
